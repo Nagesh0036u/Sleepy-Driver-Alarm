@@ -6,7 +6,6 @@ import pygame
 
 # Initialize the alarm sound
 pygame.mixer.init()
-# Make sure you have an audio file named 'alarm.wav' in your Sleepy_Driver folder
 pygame.mixer.music.load('alarm.wav') 
 
 # Constants for our sleepy logic
